@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "**/*.uid":         true,
+    "**/*.import":      true,
+    "**/*.translation": true,
+    "**/*.remap":       true,
+    "**/obj/":          true
+  }
+}

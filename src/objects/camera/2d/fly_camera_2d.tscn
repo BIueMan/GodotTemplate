@@ -1,0 +1,6 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://src/objects/camera/2d/script/fly_camera_2d.gd" id="1_cam"]
+
+[node name="FlyCamera2D" type="Camera2D"]
+script = ExtResource("1_cam")

@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot auto-generated sidecar files — regenerated on project open
+*.uid
+*.import
+*.translation
+*.remap
+
+# C# / .NET build artifacts
+obj/

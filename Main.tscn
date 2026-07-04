@@ -1,0 +1,7 @@
+[gd_scene format=4]
+
+[ext_resource type="PackedScene" path="res://src/levels/template/test_2d_square.tscn" id="1_scene"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Test2DSquare" parent="." instance=ExtResource("1_scene")]

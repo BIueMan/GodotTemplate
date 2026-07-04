@@ -1,0 +1,21 @@
+[gd_scene format=4]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat"]
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_energy = 3.0
+
+[node name="DefaultEditorLight" type="WorldEnvironment"]
+environment = SubResource("Env")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-1.0472, 2.6180, 0)
+light_energy = 1.0
+light_color = Color(1, 1, 1, 1)
+shadow_enabled = true
